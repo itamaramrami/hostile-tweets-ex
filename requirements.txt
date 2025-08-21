@@ -1,0 +1,5 @@
+fastapi
+pandas
+nltk
+pymongo
+uvicorn
